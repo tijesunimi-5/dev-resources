@@ -37,7 +37,7 @@ const page = () => {
             </p>
           </div>
         </div>
-        <p className='pt-10 ml-80 italic'>Developed by Teelight • <a href="https://dev-tijesunimi.vercel.app">View Portfolio</a></p>
+        <p className='pt-10 text-center italic'>Developed by Teelight • <a href="https://dev-tijesunimi.vercel.app">View Portfolio</a></p>
       </section>
     </main>
   )
